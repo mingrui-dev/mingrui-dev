@@ -1,11 +1,7 @@
-- 👋 Hi, I’m @lijake
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Hi, I'm Mingrui
 
-<!---
-limjake/limjake is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
-这是很久以前的事情，留个纪念吧
---->
+Python / Android 自动化方向，喜欢把重复的事交给脚本。
+
+- 目前在折腾：移动端自动化脚本、检索增强问答（RAG）
+- 常用：Python · AScript · GitHub Actions
+- 交流：Issue / PR
